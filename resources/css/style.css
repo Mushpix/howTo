@@ -1,3 +1,36 @@
 * {
-    background-color: red;
+    background-color: rgb(0, 183, 255);
+}
+
+@font-face {
+    font-family: Minecraft;
+    src: url("../fonts/Minecraftia-Regular.ttf");
+}
+
+body {
+    font-family: Minecraft;
+    color: #30343B;
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #263D27;
+    font-weight: 600;
+}
+
+h2 {
+    font-size: 2rem;
+    color: #527A3B;
+}
+
+h3 {
+    font-size: 1.5rem;
+    color: #263D27;
+}
+
+a {
+    background-color: #3a4660;
+    color: #c9af98;
+    text-decoration: none;
+    padding: 20px;
 }
